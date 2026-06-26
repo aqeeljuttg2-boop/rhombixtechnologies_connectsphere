@@ -1,0 +1,6 @@
+{
+  "name": "ConnectSphere",
+  "description": "A premium, fully functional modern social networking platform with real-time AI-powered interactions, animated dashboard, and messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
